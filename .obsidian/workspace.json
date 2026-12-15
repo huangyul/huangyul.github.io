@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "od/算法基础学习/12 BFS.md",
+                "file": "od/算法基础学习/05 栈.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "12 BFS"
+              "title": "05 栈"
             }
           }
         ]
@@ -166,7 +166,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "od/算法基础学习/12 BFS.md",
+                "file": "od/算法基础学习/05 栈.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -196,9 +196,11 @@
   "active": "6977ac4ad882d745",
   "lastOpenFiles": [
     "od/算法基础学习/11 树.md",
+    "od/算法基础学习/05 栈.md",
     "od/算法基础学习/12 BFS.md",
-    "od/算法基础学习/10 DFS.md",
+    "od/算法基础学习/01 字符串.md",
     "od/大纲.md",
+    "od/算法基础学习/10 DFS.md",
     "世软相关/接口文档.md",
     "od/算法基础学习/08 贪心算法.md",
     "未命名 4.base",
@@ -214,9 +216,7 @@
     "加班意向",
     "od/算法基础学习/03 双指针.md",
     "od/算法基础学习/06 队列.md",
-    "od/算法基础学习/05 栈.md",
     "od/算法基础学习/04 矩阵.md",
-    "od/算法基础学习/01 字符串.md",
     "blog/欢迎来到我的数字花园.md",
     "tmp-fix-index.js",
     "tmp-restore-about.js",
