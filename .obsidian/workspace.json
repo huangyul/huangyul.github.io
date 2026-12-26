@@ -28,12 +28,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "od/算法基础学习/14 DFS 与 回溯.md",
+                "file": "od/算法基础学习/09 单链表.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "14 DFS 与 回溯"
+              "title": "09 单链表"
             }
           }
         ],
@@ -52,7 +55,10 @@
               "state": {
                 "file": "od/大纲.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "大纲"
@@ -181,7 +187,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "od/算法基础学习/14 DFS 与 回溯.md",
+                "file": "od/算法基础学习/09 单链表.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -210,17 +216,18 @@
   },
   "active": "8c114e0f7b58bd97",
   "lastOpenFiles": [
-    "加班意向/2026-11-04.md",
-    "od/算法基础学习/14 DFS 与 回溯.md",
-    "od/算法基础学习/09 单链表.md",
-    "od/算法基础学习/13 数组结构.md",
-    "od/大纲.md",
-    "od/算法基础学习/12 BFS.md",
     "od/算法基础学习/11 树.md",
+    "od/算法基础学习/09 单链表.md",
+    "od/大纲.md",
+    "od/算法基础学习/10 DFS.md",
+    "od/算法基础学习/14 DFS 与 回溯.md",
+    "od/算法基础学习/13 数组结构.md",
+    "od/算法基础学习/12 BFS.md",
+    "世软相关/各种账号密码.md",
     "od/算法基础学习/03 双指针.md",
+    "加班意向/2026-11-04.md",
     "od/算法基础学习/05 栈.md",
     "od/算法基础学习/01 字符串.md",
-    "od/算法基础学习/10 DFS.md",
     "世软相关/接口文档.md",
     "od/算法基础学习/08 贪心算法.md",
     "未命名 4.base",
@@ -246,7 +253,6 @@
     "ai-agents-from-zero/26-LangGraph多智能体与A2A.md",
     "世软相关/# 版本发布模块 · 前端重构需求文档.md",
     "od/算法题/2026-08-17.md",
-    "od/算法题/2026-08-19.md",
     "未命名.canvas",
     "未命名 1.canvas",
     "static/image/Pasted image 20260810101515.png",
